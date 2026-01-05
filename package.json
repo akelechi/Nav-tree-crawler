@@ -1,0 +1,36 @@
+{
+  "name": "nav-tree-crawler",
+  "version": "2.0.0",
+  "description": "A recursive web crawler that captures full-page screenshots along navigation chains",
+  "main": "src/crawler.js",
+  "bin": {
+    "nav-tree-crawler": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "example": "node examples/basic.js"
+  },
+  "keywords": [
+    "crawler",
+    "screenshot",
+    "navigation",
+    "testing",
+    "qa",
+    "playwright",
+    "full-page-screenshot",
+    "site-audit",
+    "stealth",
+    "authenticated-crawl"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "fs-extra": "^11.2.0",
+    "playwright": "^1.57.0",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
